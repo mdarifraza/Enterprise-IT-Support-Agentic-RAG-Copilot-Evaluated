@@ -1,0 +1,17 @@
+{
+  "total_cases": 12,
+  "successful_cases": 12,
+  "error_rate": 0.0,
+  "metrics": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.9583,
+    "context_precision": 0.3333,
+    "context_recall": 1.0,
+    "answer_correctness": 1.0,
+    "route_accuracy": 1.0,
+    "source_accuracy": 1.0,
+    "average_latency_seconds": 4.5008
+  },
+  "overall_quality_score": 0.8988,
+  "quality_gate": "PASS"
+}
